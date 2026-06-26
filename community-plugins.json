@@ -35803,5 +35803,12 @@
     "author": "lunerfox",
     "description": "Render live, auto-refreshing Gitea issue cards in your notes and create issues without leaving the editor. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lunerfox/obsidian-gitea-cards"
+  },
+  {
+    "id": "Tetromino",
+    "name": "Tetromino",
+    "author": "frostmute",
+    "description": "One-way import from Are.na channels into your Obsidian vault as Markdown notes.",
+    "repo": "frostmute/Tetromino"
   }
 ]
